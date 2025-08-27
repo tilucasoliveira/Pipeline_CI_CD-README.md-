@@ -51,7 +51,7 @@ Adicione os Arquivos: Adicione os arquivos Dockerfile e .gitlab-ci.yml (disponib
 
 Commit e Push: Faça o commit e o push dos arquivos para o seu repositório.
 
-git clone https://seu-repositorio-gitlab.com/seu-usuario/seu-projeto.git
+
 cd seu-projeto
 # Adicione os arquivos Dockerfile e .gitlab-ci.yml
 git add .
